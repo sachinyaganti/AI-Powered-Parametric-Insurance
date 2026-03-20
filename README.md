@@ -1,4 +1,3 @@
-🚀 AI Parametric Income Shield for Swiggy Riders
 🌟 Overview
 
 Gig workers such as Swiggy delivery partners rely heavily on daily earnings. External disruptions like heavy rain, extreme heat, and poor air quality can reduce working hours, leading to 20–30% income loss.
@@ -15,6 +14,23 @@ Gig workers such as Swiggy delivery partners rely heavily on daily earnings. Ext
 
 💡 Zero paperwork • Zero delays • Zero manual claims
 
+🎨 UI/UX Design (Figma)
+
+👉 View Dashboard Design Here:
+🔗 https://www.figma.com/make/NmyXQTnOzdbZ2U4HKFlajD/INCOME-SHIELD?p=f&t=qdv95SBWS66mvUP9-0&fullscreen=1
+
+✨ Design Highlights
+
+📊 Clean risk visualization dashboards
+
+🌦️ Real-time weather + AQI indicators
+
+💰 Earnings protection tracker
+
+⚡ Instant claim notifications
+
+📍 Location-based risk insights
+
 🎯 Problem Statement
 👤 Target Persona
 
@@ -30,51 +46,26 @@ Income highly dependent on weather & environmental conditions
 
 Ravi – Swiggy Rider, Hyderabad
 
-🌧️ Heavy rain starts → Orders drop
+🌧️ Heavy rain → Orders drop
 
 ⏱️ Works only 3 hours instead of 9
 
 💸 Loses around ₹400 income
 
-👉 Current Gap: No protection against income disruption
-👉 Our Solution: Fully automated compensation system
+👉 Problem: No income protection
+👉 Solution: Fully automated compensation system
 
 🔄 System Workflow
-⚙️ End-to-End Flow
 
-📝 User registers & selects a weekly plan
-
-🌐 System fetches real-time data (Weather, AQI)
-
-🤖 AI Risk Engine calculates risk score
-
-⚡ Trigger Engine evaluates conditions
-
-🔍 Fraud Detection validates claims
-
-📄 Claim is auto-generated
-
-💸 Instant payout is processed
 
 💰 Weekly Premium Model
 📌 Formula
-Weekly Premium
-=
-Base Price
-+
-(
-Risk Score
-×
-Factor
-)
-Weekly Premium=Base Price+(Risk Score×Factor)
+Weekly Premium = Base Price + (Risk Score × Factor)
 📊 Example
-
-Base Price = ₹50
-
-Risk Score = 0.8
-
-Factor = 40
+Parameter	Value
+Base Price	₹50
+Risk Score	0.8
+Factor	40
 
 👉 Premium = ₹82/week
 
@@ -82,19 +73,18 @@ Factor = 40
 
 📈 High-risk zones → Higher premium
 
-⚖️ Ensures fairness + long-term sustainability
+⚖️ Fair & sustainable pricing
 
 ⚡ Parametric Trigger System (Core Innovation)
-🔥 Automatic Claim Conditions
 Condition	Trigger
 🌧️ Rain > 50mm	Claim
 🌡️ Temperature > 42°C	Claim
 🌫️ AQI > 300	Claim
 
-👉 No manual claim filing required
+👉 No manual claims required
 
 🤖 AI/ML Components
-✅ 1. Risk Prediction Model
+1️⃣ Risk Prediction Model
 
 Type: Regression / Classification
 
@@ -110,59 +100,38 @@ Output:
 
 📊 Risk Score (0–1)
 
-✅ 2. Fraud Detection Model
+2️⃣ Fraud Detection Model
 
 Type: Anomaly Detection
 
 Detects:
 
-Fake GPS locations
+Fake GPS
 
 Repeated claims
 
 Suspicious patterns
 
-✅ 3. Income Estimation Model (Bonus)
+3️⃣ Income Estimation Model (Bonus)
 
-Predicts expected daily earnings
+Predicts daily earnings
 
-Enables dynamic compensation payouts
+Enables dynamic compensation
 
 🧱 System Architecture
-🏗️ Components
-📱 Frontend
+Frontend (React)
+       ↓
+Backend (Spring Boot - Java)
+       ↓
+Core Engines (AI + Logic)
+       ↓
+External APIs (Weather, AQI, Maps)
+       ↓
+Payment Gateway (Razorpay)
+📊 Dashboard Preview
 
-React / HTML-CSS
+(Use screenshots from your Figma or app here)
 
-Interactive dashboard
-
-⚙️ Backend (Java Preferred)
-
-Spring Boot
-
-REST APIs
-
-🧠 Core Engines
-
-Risk Engine
-
-Trigger Engine
-
-Fraud Detection Engine
-
-🌐 External APIs
-
-Weather API
-
-AQI API
-
-Maps API
-
-💳 Payments
-
-Razorpay (Test Mode)
-
-📊 Dashboard Features
 👤 Worker Dashboard
 
 Active coverage
@@ -171,7 +140,7 @@ Risk level
 
 Claim history
 
-Protected earnings
+Earnings protected
 
 🏢 Admin Dashboard
 
@@ -181,16 +150,22 @@ Fraud alerts
 
 Claim analytics
 
+⚙️ Tech Stack
+Layer	Technology
+Frontend	React / HTML-CSS
+Backend	Java (Spring Boot)
+AI/ML	Python / ML Models
+APIs	Weather API, AQI API
+Payments	Razorpay
+Design	Figma
 🧪 Development Roadmap
 🥇 Phase 1 – Prototype
 
-Basic login system
+Login system
 
 Plan selection
 
 Mock triggers
-
-Simple dashboard
 
 🥈 Phase 2 – Intelligence
 
@@ -198,55 +173,34 @@ AI risk scoring
 
 Fraud detection
 
-Real API integration
+Real APIs
 
 🥉 Phase 3 – Automation
 
-Full automation
-
 Smart pricing
+
+Full automation
 
 Map-based risk zones
 
-🌐 Platform Choice
-💻 Web App (Current)
-
-Faster to build & demo
-
-Easy testing
-
-📱 Mobile App (Future Scope)
-
-Real-time GPS tracking
-
-Push notifications
-
-Better user adoption
-
 🚀 Key Innovations
 
-⚡ Zero-touch insurance system
+⚡ Zero-touch insurance
 
-🤖 AI-driven dynamic pricing
+🤖 AI-driven pricing
 
-🌦️ Real-time parametric triggers
+🌦️ Real-time triggers
 
-🔍 Built-in fraud detection
+🔍 Fraud detection
 
-💸 Instant payout simulation
+💸 Instant payouts
 
 📌 Future Enhancements
 
-📍 Real-time GPS tracking
+📍 Live GPS tracking
 
-📊 Personalized rider risk profiles
+📊 Personalized risk profiles
 
-🧾 Blockchain-based claim records
+🧾 Blockchain claim records
 
-🤝 Integration with Swiggy/Zomato platforms
-
-🏁 Conclusion
-
-This project demonstrates how AI + Parametric Insurance can revolutionize financial protection for gig workers by making claims:
-
-👉 Instant • Transparent • Automated
+🤝 Swiggy/Zomato integration
